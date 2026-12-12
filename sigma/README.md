@@ -1,6 +1,6 @@
 # Bad Apple but it plays in multiple browser windows
 
-Live deployment: [https://bad-apple.oirnoir.dev/](https://bad-apple.oirnoir.dev/)
+
 
 Calibrating it lets it know the distance from the top of the browser window to the top of the screen. This lets it display things properly.
 
